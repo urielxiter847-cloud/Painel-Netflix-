@@ -1,0 +1,88 @@
+body {
+      margin: 0;
+        font-family: Arial, sans-serif;
+          background-color: #000;
+            color: white;
+              overflow-x: hidden;
+              }
+
+              .movie-grid {
+                display: flex;
+                  flex-wrap: wrap;
+                    justify-content: center;
+                      padding: 20px;
+                        filter: blur(4px);
+                          z-index: 0;
+                          }
+
+                          .movie-grid img {
+                            margin: 10px;
+                              width: 200px;
+                                height: 300px;
+                                  object-fit: cover;
+                                    border-radius: 8px;
+                                    }
+
+                                    .overlay {
+                                      position: absolute;
+                                        top: 0;
+                                          left: 0;
+                                            width: 100%;
+                                              padding: 20px;
+                                                background: rgba(0, 0, 0, 0.6);
+                                                  z-index: 1;
+                                                  }
+
+                                                  header {
+                                                    display: flex;
+                                                      justify-content: space-between;
+                                                        align-items: center;
+                                                        }
+
+                                                        .logo {
+                                                          font-size: 2em;
+                                                            color: red;
+                                                              margin: 0;
+                                                              }
+
+                                                              .login-btn {
+                                                                padding: 10px 20px;
+                                                                  background-color: red;
+                                                                    border: none;
+                                                                      color: white;
+                                                                        cursor: pointer;
+                                                                          font-weight: bold;
+                                                                            border-radius: 5px;
+                                                                            }
+
+                                                                            .login-form {
+                                                                              margin-top: 30px;
+                                                                                background-color: rgba(20, 20, 20, 0.9);
+                                                                                  padding: 20px;
+                                                                                    width: 300px;
+                                                                                      border-radius: 8px;
+                                                                                      }
+
+                                                                                      .login-form input {
+                                                                                        width: 100%;
+                                                                                          margin-bottom: 10px;
+                                                                                            padding: 10px;
+                                                                                              border: none;
+                                                                                                border-radius: 4px;
+                                                                                                }
+
+                                                                                                .login-form button {
+                                                                                                  width: 100%;
+                                                                                                    padding: 10px;
+                                                                                                      background-color: red;
+                                                                                                        border: none;
+                                                                                                          color: white;
+                                                                                                            font-weight: bold;
+                                                                                                              border-radius: 4px;
+                                                                                                                cursor: pointer;
+                                                                                                                }
+
+                                                                                                                .hidden {
+                                                                                                                  display: none;
+                                                                                                                  }
+}

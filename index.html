@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Clone Netflix</title>
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+          <div class="overlay">
+              <header>
+                    <h1 class="logo">Netflix</h1>
+                          <button class="login-btn">Login</button>
+                              </header>
+
+                                  <div class="login-form hidden">
+                                        <h2>Entrar</h2>
+                                              <input type="text" placeholder="Email ou telefone">
+                                                    <input type="password" placeholder="Senha">
+                                                          <button>Entrar</button>
+                                                                <p><a href="#">Esqueceu a senha?</a></p>
+                                                                    </div>
+                                                                      </div>
+
+                                                                        <div class="movie-grid">
+                                                                            <!-- Imagens de filmes -->
+                                                                                <img src="https://via.placeholder.com/200x300?text=Filme+1" alt="Filme 1">
+                                                                                    <img src="https://via.placeholder.com/200x300?text=Filme+2" alt="Filme 2">
+                                                                                        <img src="https://via.placeholder.com/200x300?text=Filme+3" alt="Filme 3">
+                                                                                            <img src="https://via.placeholder.com/200x300?text=Filme+4" alt="Filme 4">
+                                                                                                <img src="https://via.placeholder.com/200x300?text=Filme+5" alt="Filme 5">
+                                                                                                    <!-- Adicione mais se quiser -->
+                                                                                                      </div>
+
+                                                                                                        <script>
+                                                                                                            // Mostra e esconde o formulário de login
+                                                                                                                const loginBtn = document.querySelector('.login-btn');
+                                                                                                                    const loginForm = document.querySelector('.login-form');
+                                                                                                                        loginBtn.addEventListener('click', () => {
+                                                                                                                              loginForm.classList.toggle('hidden');
+                                                                                                                                  });
+                                                                                                                                    </script>
+                                                                                                                                    </body>
+                                                                                                                                    </html>
